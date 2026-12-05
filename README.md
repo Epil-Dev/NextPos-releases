@@ -1,3 +1,3 @@
-# InnoPos Releases
+# NextPos Releases
 
-Däpôt des mises à jour InnoPos.
+Dépôt des mises à jour NextPos.
